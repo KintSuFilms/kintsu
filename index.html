@@ -1,1 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KINTSU | Cinematografía Aérea & FPV</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background-color: #08080a;
+            color: #f4f4f6;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+        }
+        a { text-decoration: none; color: inherit; }
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(8, 8, 10, 0.9);
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 100;
+        }
+        .brand {
+            font-size: 24px;
+            font-weight: 700;
+            letter-spacing: 0.3em;
+            color: #ffffff;
+        }
+        nav { display: flex; gap: 30px; font-size: 13px; text-transform: uppercase; letter-spacing: 0.15em; color: #a1a1aa; }
+        nav a:hover { color: #f59e0b; }
+        .btn-gold {
+            padding: 10px 22px;
+            border: 1px solid #f59e0b;
+            color: #f59e0b;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            transition: 0.3s;
+        }
+        .btn-gold:hover { background: #f59e0b; color: #000; }
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 120px 20px 60px;
+            background: radial-gradient(circle at center, rgba(245, 158, 11, 0.08) 0%, #08080a 70%);
+        }
+        .subtitle { color: #f59e0b; font-size: 12px; letter-spacing: 0.4em; text-transform: uppercase; margin-bottom: 20px; }
+        h1 { font-size: 64px; letter-spacing: 0.25em; font-weight: 700; margin-bottom: 20px; }
+        .hero p { max-width: 600px; color: #a1a1aa; font-size: 17px; margin-bottom: 35px; }
+        .hero-btns { display: flex; gap: 15px; flex-wrap: wrap; justify-content: center; }
+        .btn-white { background: #fff; color: #000; padding: 14px 30px; font-size: 12px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; }
+        .btn-white:hover { background: #f59e0b; }
+        .btn-outline { border: 1px solid rgba(255,255,255,0.2); padding: 14px 30px; font-size: 12px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; }
+        section { max-width: 1100px; margin: 0 auto; padding: 80px 20px; }
+        h2 { font-size: 32px; font-weight: 300; margin-bottom: 30px; }
+        .video-box {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            background: #121216;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        .video-box iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+        .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
+        .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+        .card-title { margin-top: 12px; font-size: 16px; font-weight: 500; }
+        .photo-card { aspect-ratio: 4/5; background: #121216; overflow: hidden; border: 1px solid rgba(255,255,255,0.1); }
+        .photo-card img { width: 100%; height: 100%; object-fit: cover; }
+        footer { text-align: center; padding: 80px 20px; border-top: 1px solid rgba(255,255,255,0.08); background: #050507; }
+        @media (max-width: 768px) {
+            nav { display: none; }
+            h1 { font-size: 42px; }
+        }
+    </style>
+</head>
+<body>
 
+    <header>
+        <a href="#" class="brand">KINTSU</a>
+        <nav>
+            <a href="#showreel">Showreel</a>
+            <a href="#videos">Videos 4K</a>
+            <a href="#fotos">Fotografía</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+        <a href="#contacto" class="btn-gold">Contratar</a>
+    </header>
+
+    <div class="hero">
+        <div class="subtitle">Cinematografía Aérea en Alta Resolución</div>
+        <h1>KINTSU</h1>
+        <p>Perspectivas únicas desde el aire. Producción audiovisual cinematográfica en 4K y fotografía aérea de alto impacto.</p>
+        <div class="hero-btns">
+            <a href="#showreel" class="btn-white">Ver Showreel 4K</a>
+            <a href="#fotos" class="btn-outline">Explorar Galería</a>
+        </div>
+    </div>
+
+    <section id="showreel">
+        <div class="subtitle" style="margin-bottom: 8px;">Destacado</div>
+        <h2>Showreel Oficial 4K</h2>
+        <div class="video-box">
+            <!-- REEMPLAZA dQw4w9WgXcQ POR EL ID DE TU VIDEO DE YOUTUBE -->
+            <iframe src="https://youtube.com" allowfullscreen></iframe>
+        </div>
+    </section>
+
+    <section id="videos">
+        <div class="subtitle" style="margin-bottom: 8px;">Portafolio</div>
+        <h2>Producciones Recientes</h2>
+        <div class="grid-2">
+            <div>
+                <div class="video-box">
+                    <iframe src="https://youtube.com" allowfullscreen></iframe>
+                </div>
+                <div class="card-title">Horizonte Costero — 4K 60fps</div>
+            </div>
+            <div>
+                <div class="video-box">
+                    <iframe src="https://youtube.com" allowfullscreen></iframe>
+                </div>
+                <div class="card-title">Arquitectura & Luz — D-Log M</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="fotos">
+        <div class="subtitle" style="margin-bottom: 8px;">Capturas</div>
+        <h2>Fotografía Aérea</h2>
+        <div class="grid-3">
+            <!-- REEMPLAZA LOS ENLACES src POR TUS FOTOS DE CLOUDINARY -->
+            <div class="photo-card">
+                <img src="https://unsplash.com" alt="Aérea 1">
+            </div>
+            <div class="photo-card">
+                <img src="https://unsplash.com" alt="Aérea 2">
+            </div>
+            <div class="photo-card">
+                <img src="https://unsplash.com" alt="Aérea 3">
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacto">
+        <div class="brand" style="margin-bottom: 15px;">KINTSU</div>
+        <p style="color: #a1a1aa; margin-bottom: 25px;">¿Tienes un proyecto en mente? Hablemos.</p>
+        <a href="mailto:contacto@kintsu.com" class="btn-white" style="background: #f59e0b;">Enviar Correo</a>
+        <p style="margin-top: 50px; font-size: 12px; color: #52525b;">© 2026 KINTSU Aerial Cinematography</p>
+    </footer>
+
+</body>
+</html>
