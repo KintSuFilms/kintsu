@@ -70,13 +70,14 @@
             border: 1px solid rgba(255,255,255,0.1);
         }
         .video-box iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
-        .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
+        .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
         .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
         .card-title { margin-top: 12px; font-size: 16px; font-weight: 500; }
         .photo-card { aspect-ratio: 4/5; background: #121216; overflow: hidden; border: 1px solid rgba(255,255,255,0.1); }
         .photo-card img { width: 100%; height: 100%; object-fit: cover; }
         footer { text-align: center; padding: 80px 20px; border-top: 1px solid rgba(255,255,255,0.08); background: #050507; }
         @media (max-width: 768px) {
+            header { padding: 16px 20px; }
             nav { display: none; }
             h1 { font-size: 42px; }
         }
@@ -109,8 +110,13 @@
         <div class="subtitle" style="margin-bottom: 8px;">Destacado</div>
         <h2>Showreel Oficial 4K</h2>
         <div class="video-box">
-            <!-- REEMPLAZA 9p7si2B9NMs POR EL ID DE TU VIDEO DE YOUTUBE -->
-            <iframe src="https://youtube.com" allowfullscreen></iframe>
+            <iframe 
+                src="https://youtube-nocookie.com" 
+                title="KINTSU Showreel 4K"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                allowfullscreen>
+            </iframe>
         </div>
     </section>
 
@@ -120,13 +126,27 @@
         <div class="grid-2">
             <div>
                 <div class="video-box">
-                    <iframe src="https://youtube.com" allowfullscreen></iframe>
+                    <!-- REEMPLAZA 3oZ2hY6L1u8 POR EL ID DE TU SEGUNDO VIDEO -->
+                    <iframe 
+                        src="https://youtube-nocookie.com" 
+                        title="Producción 1"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                        allowfullscreen>
+                    </iframe>
                 </div>
                 <div class="card-title">Horizonte Costero — 4K 60fps</div>
             </div>
             <div>
                 <div class="video-box">
-                    <iframe src="https://youtube.com" allowfullscreen></iframe>
+                    <!-- REEMPLAZA 3oZ2hY6L1u8 POR EL ID DE TU TERCER VIDEO -->
+                    <iframe 
+                        src="https://youtube-nocookie.com" 
+                        title="Producción 2"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                        allowfullscreen>
+                    </iframe>
                 </div>
                 <div class="card-title">Arquitectura & Luz — D-Log M</div>
             </div>
