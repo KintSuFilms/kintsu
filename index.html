@@ -4,8 +4,37 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KINTSU | Cinematografía Aérea</title>
+<link href="https://googleapis.com" rel="stylesheet">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}body{background:#08080a;color:#f4f4f6;font-family:system-ui,-apple-system,sans-serif;line-height:1.6}a{text-decoration:none;color:inherit}header{position:fixed;top:0;width:100%;background:rgba(8,8,10,.92);border-bottom:1px solid rgba(255,255,255,.08);padding:18px 32px;display:flex;justify-content:space-between;align-items:center;z-index:99}.brand{font-size:22px;font-weight:700;letter-spacing:.3em}nav{display:flex;gap:24px;font-size:12px;text-transform:uppercase;letter-spacing:.15em;color:#a1a1aa}.btn-gold{padding:9px 20px;border:1px solid #f59e0b;color:#f59e0b;font-size:11px;text-transform:uppercase;letter-spacing:.15em}.hero{min-height:92vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:110px 20px 50px}.sub{color:#f59e0b;font-size:11px;letter-spacing:.35em;text-transform:uppercase;margin-bottom:14px}h1{font-size:56px;letter-spacing:.25em;margin-bottom:16px}.hero p{max-width:580px;color:#a1a1aa;margin-bottom:30px}.btns{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}.btn-w{background:#fff;color:#000;padding:13px 28px;font-size:12px;font-weight:700;letter-spacing:.15em;text-transform:uppercase}.btn-o{border:1px solid rgba(255,255,255,.25);padding:13px 28px;font-size:12px;font-weight:700;letter-spacing:.15em;text-transform:uppercase}section{max-width:1080px;margin:0 auto;padding:70px 20px}h2{font-size:28px;font-weight:300;margin-bottom:24px}.vbox{position:relative;padding-bottom:56.25%;height:0;background:#121216;border:1px solid rgba(255,255,255,.1)}.vbox iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}.pcard{position:relative;aspect-ratio:4/5;background:#121216;overflow:hidden;border:1px solid rgba(255,255,255,.1)}.pcard img{width:100%;height:100%;object-fit:cover}.pcap{position:absolute;bottom:0;left:0;right:0;padding:14px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-size:13px}footer{text-align:center;padding:70px 20px;border-top:1px solid rgba(255,255,255,.08);background:#050507}@media(max-width:768px){nav{display:none}h1{font-size:38px}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#08080a;color:#f4f4f6;font-family:system-ui,-apple-system,sans-serif;line-height:1.6}
+a{text-decoration:none;color:inherit}
+header{position:fixed;top:0;width:100%;background:rgba(8,8,10,.92);border-bottom:1px solid rgba(255,255,255,.08);padding:18px 32px;display:flex;justify-content:space-between;align-items:center;z-index:99}
+.brand{font-family:'Cinzel',serif;font-size:28px;font-weight:900;letter-spacing:.32em;color:#fff;text-shadow:0 0 20px rgba(245,158,11,.25)}
+nav{display:flex;gap:24px;font-size:12px;text-transform:uppercase;letter-spacing:.15em;color:#a1a1aa}
+nav a:hover{color:#f59e0b}
+.btn-gold{padding:9px 20px;border:1px solid #f59e0b;color:#f59e0b;font-size:11px;text-transform:uppercase;letter-spacing:.15em;transition:.3s}
+.btn-gold:hover{background:#f59e0b;color:#000}
+.hero{min-height:95vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:120px 20px 60px;background:radial-gradient(circle at center,rgba(245,158,11,.13) 0%,#08080a 68%)}
+.sub{color:#f59e0b;font-size:12px;letter-spacing:.4em;text-transform:uppercase;margin-bottom:18px}
+h1{font-family:'Cinzel',serif;font-size:clamp(54px,11vw,118px);font-weight:900;letter-spacing:.28em;line-height:1.05;margin-bottom:24px;padding-left:.28em;background:linear-gradient(180deg,#ffffff 25%,#fde68a 65%,#d97706 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 10px 30px rgba(245,158,11,.22))}
+.hero p{max-width:580px;color:#a1a1aa;font-size:17px;margin-bottom:34px}
+.btns{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+.btn-w{background:#fff;color:#000;padding:13px 28px;font-size:12px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;transition:.3s}
+.btn-w:hover{background:#f59e0b}
+.btn-o{border:1px solid rgba(255,255,255,.25);padding:13px 28px;font-size:12px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;transition:.3s}
+.btn-o:hover{border-color:#f59e0b;color:#f59e0b}
+section{max-width:1080px;margin:0 auto;padding:70px 20px}
+h2{font-size:28px;font-weight:300;margin-bottom:24px}
+.vbox{position:relative;padding-bottom:56.25%;height:0;background:#121216;border:1px solid rgba(255,255,255,.1)}
+.vbox iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.pcard{position:relative;aspect-ratio:4/5;background:#121216;overflow:hidden;border:1px solid rgba(255,255,255,.1)}
+.pcard img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.pcard:hover img{transform:scale(1.04)}
+.pcap{position:absolute;bottom:0;left:0;right:0;padding:14px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-size:13px}
+footer{text-align:center;padding:75px 20px;border-top:1px solid rgba(255,255,255,.08);background:#050507}
+@media(max-width:768px){header{padding:16px 20px}nav{display:none}.brand{font-size:22px}}
 </style>
 </head>
 <body>
@@ -33,7 +62,7 @@
 </div>
 </section>
 <footer id="contacto">
-<div class="brand" style="margin-bottom:14px">KINTSU</div>
+<div class="brand" style="font-size:36px;margin-bottom:14px">KINTSU</div>
 <div class="btns" style="margin-top:20px">
 <a href="mailto:kintsufilms@gmail.com" class="btn-w" style="background:#f59e0b">kintsufilms@gmail.com</a>
 <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="btn-o">@Kintsu.Cinematography</a>
