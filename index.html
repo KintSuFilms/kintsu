@@ -22,7 +22,7 @@ h1{font-family:'Cinzel',serif;font-size:clamp(54px,11vw,118px);font-weight:900;l
 .btns{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
 .btn-w{background:#fff;color:#000;padding:13px 28px;font-size:12px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;transition:.3s}
 .btn-w:hover{background:#f59e0b}
-.btn-o{border:1px solid rgba(255,255,255,.25);padding:13px 28px;font-size:12px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;transition:.3s}
+.btn-o{border:1px solid rgba(255,255,255,.25);padding:13px 28px;font-size:12px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;transition:.3s;cursor:pointer}
 .btn-o:hover{border-color:#f59e0b;color:#f59e0b}
 section{max-width:1080px;margin:0 auto;padding:70px 20px}
 h2{font-size:28px;font-weight:300;margin-bottom:24px}
@@ -65,7 +65,7 @@ footer{text-align:center;padding:75px 20px;border-top:1px solid rgba(255,255,255
 <div class="brand" style="font-size:36px;margin-bottom:14px">KINTSU</div>
 <div class="btns" style="margin-top:20px">
 <a href="mailto:kintsufilms@gmail.com" class="btn-w" style="background:#f59e0b">kintsufilms@gmail.com</a>
-<a href="https://instagram.com" class="btn-o">Instagram</a>
+<a href="https://instagram.com" onclick="if(/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)){window.location='instagram://user?username=kintsu.cinematography';setTimeout(function(){window.location='https://instagram.com';},800);return false;}" class="btn-o">Instagram</a>
 <a href="https://tiktok.com" class="btn-o">TikTok</a>
 </div>
 </footer>
